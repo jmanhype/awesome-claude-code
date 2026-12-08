@@ -38,6 +38,7 @@ A list of Claude Code plugins, MCP servers, editor integrations, and learning re
 | [Atlassian Remote MCP](https://developer.atlassian.com/platform/model-context-protocol/) | OAuth | Jira, Confluence |
 | [GitHub MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | Token | Repos, issues, PRs, workflows |
 | [Google Workspace MCP](https://github.com/aekanun2020/Google-MCP-Servers) | OAuth | Sheets, Drive, Gmail, Calendar, Docs, Slides, Tasks |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | None (docs) / Ed25519 (spend) | Virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 digital gift cards |
 | [Notion MCP](https://www.notion.so/help/add-and-manage-connections-with-the-api#mcp) | OAuth | Notion workspaces |
 | [Supabase MCP](https://supabase.com/blog/supabase-mcp) | OAuth / HTTP | Supabase projects |
 
