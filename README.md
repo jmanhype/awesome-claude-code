@@ -40,6 +40,7 @@ A list of Claude Code plugins, MCP servers, editor integrations, and learning re
 | [Google Workspace MCP](https://github.com/aekanun2020/Google-MCP-Servers) | OAuth | Sheets, Drive, Gmail, Calendar, Docs, Slides, Tasks |
 | [Notion MCP](https://www.notion.so/help/add-and-manage-connections-with-the-api#mcp) | OAuth | Notion workspaces |
 | [Supabase MCP](https://supabase.com/blog/supabase-mcp) | OAuth / HTTP | Supabase projects |
+| [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) | Zero-auth quotes / Bearer / x402 | Physical USPS mail (postcards, Certified Mail, letters, checks, EDDM), managed email, and 3 Agent Skills |
 
 ## Editor Integrations
 
