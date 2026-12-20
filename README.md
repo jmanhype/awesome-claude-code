@@ -9,7 +9,7 @@ A list of Claude Code plugins, MCP servers, editor integrations, and learning re
 | Plugins listed | 4 |
 | MCP servers | 5 |
 | Editor integrations | 6 |
-| Learning resources | 5 |
+| Learning resources | 6 |
 | Last updated | 2025-Q2 |
 
 ## Installation
@@ -61,6 +61,7 @@ A list of Claude Code plugins, MCP servers, editor integrations, and learning re
 | [Connect Claude Code to tools via MCP](https://docs.claude.com/en/docs/claude-code/mcp) | Official MCP integration guide |
 | [VS Code integration](https://docs.claude.com/en/docs/claude-code/vs-code) | Official VS Code extension docs |
 | [JetBrains integration](https://docs.claude.com/en/docs/claude-code/jetbrains) | Official JetBrains plugin docs |
+| [Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle/blob/main/guide/agents.md) | The build-rattle skill uses 11 chapters to help AI agents build complete Rattle applications in Claude Code. |
 
 ## Limitations
 
