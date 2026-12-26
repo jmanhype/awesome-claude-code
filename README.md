@@ -36,6 +36,7 @@ A list of Claude Code plugins, MCP servers, editor integrations, and learning re
 | Name | Auth | Coverage |
 |------|------|----------|
 | [Atlassian Remote MCP](https://developer.atlassian.com/platform/model-context-protocol/) | OAuth | Jira, Confluence |
+| [Bump Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) | OAuth 2.1 / Bearer (free) | Audio mastering, LUFS, BPM/key, split sheets, royalty CSV audit, DJ & guitar rig tools (36 tools + 8 Agent Skills) |
 | [GitHub MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | Token | Repos, issues, PRs, workflows |
 | [Google Workspace MCP](https://github.com/aekanun2020/Google-MCP-Servers) | OAuth | Sheets, Drive, Gmail, Calendar, Docs, Slides, Tasks |
 | [Notion MCP](https://www.notion.so/help/add-and-manage-connections-with-the-api#mcp) | OAuth | Notion workspaces |
